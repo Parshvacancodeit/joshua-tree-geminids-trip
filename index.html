@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Tree Geminids trip</title>
+<meta name="claude:search" content="A one-page illustrated itinerary for a two-day Joshua Tree National Park trip timed to the Geminid meteor shower. It has a night-sky timeline, hour-by-hour plans for both days with insider tips, ranked stargazing spots, photo settings, closures and a packing checklist, plus a per-person budget. Dark desert-night look with sand-coloured day sections, like a travel poster crossed with a field guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--night:#17111c;--night2:#231a2a;--sand:#efdfc2;--sand2:#e3cca5;--dirt:#2b1a12;--ink:#f3e6cf;--dim:#c9b8a3;--coral:#ff8a5c;--star:#ffe9b8;--line:#3a2c40}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rye,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,58px)}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:8px}
+h3{font-size:20px}
+a{color:var(--coral)}
+p{margin:.4em 0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{max-width:68ch;color:var(--dim);font-size:17px}
+.scroll{overflow-x:auto;display:flex;gap:6px;white-space:nowrap;padding:10px max(5vw,16px);background:#0f0b13;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px;background:var(--night2);font-size:14px;font-weight:600}
+.scroll a:hover,.scroll a:focus-visible{background:var(--coral);color:#1a0f0a;outline:none}
+svg.ic,i[data-lucide]{width:20px;height:20px;stroke-width:2;flex:none}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;overflow:hidden;background:#0b0910}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .t{position:relative;padding:0 max(5vw,16px) clamp(24px,4vw,48px);max-width:1240px;margin:0 auto;width:100%}
+.hero .kicker{font-weight:600;color:var(--star);font-size:15px;margin-bottom:10px}
+.hero p.sub{font-size:18px;max-width:52ch;color:#f6ead6;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{display:flex;gap:10px;align-items:center;background:rgba(15,10,18,.78);border:1px solid #4a3850;padding:10px 14px;border-radius:12px}
+.chip b{display:block;font-size:20px;line-height:1.1;color:var(--star)}
+.chip span{font-size:13px;color:var(--dim)}
+.chip i,.chip svg{color:var(--coral)}
+
+/* sky events */
+.sky{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.ev{background:var(--night2);border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start}
+.ev .hd{display:flex;gap:10px;align-items:center}
+.ev .hd i,.ev .hd svg{color:var(--star);width:24px;height:24px}
+.ev .when{font-size:14px;color:var(--coral);font-weight:600}
+.ev p{color:var(--dim);font-size:15px;margin:0}
+.ev.big{grid-column:1/-1;background:linear-gradient(120deg,#2d1d2b,#3a2230);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.ev.big .num{font-family:Rye,serif;font-size:clamp(48px,8vw,92px);color:var(--star);line-height:1}
+@media(max-width:700px){.ev.big{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:14px;color:var(--dim);border-left:3px solid var(--coral);padding-left:12px;margin-top:16px;max-width:80ch}
+
+/* night timeline */
+.tl{margin-top:26px}
+.bar{position:relative;height:56px;border-radius:12px;background:linear-gradient(90deg,#ff8a5c 0%,#7a3b52 4%,#2a1a33 10%,#07060b 16%,#07060b 84%,#2a1a33 92%,#9b5a64 97%,#ffb27a 100%)}
+.rate{position:absolute;left:33%;right:16%;bottom:0;height:100%;background:linear-gradient(90deg,rgba(255,233,184,0) 0%,rgba(255,233,184,.18) 50%,rgba(255,233,184,.42) 78%,rgba(255,233,184,.25) 100%);border-radius:0 12px 12px 0}
+.mk{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--star)}
+.mk::after{content:attr(data-n);position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:var(--star);color:#1a0f0a;font-weight:700;font-size:13px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center}
+.hrs{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-top:8px}
+.tlist{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px 24px}
+.tlist li{display:grid;grid-template-columns:26px 78px minmax(0,1fr);gap:8px;align-items:baseline}
+.tlist .n{background:var(--star);color:#1a0f0a;font-weight:700;font-size:13px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center}
+.tlist .tm{font-weight:700;color:var(--coral)}
+
+/* day bands */
+.day{background:var(--sand);color:var(--dirt)}
+.day .lede{color:#5a4230}
+.day a{color:#a3361a}
+.dayhead{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
+.dayhead .meta{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:var(--dirt);color:var(--sand);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.pill i,.pill svg{width:16px;height:16px}
+.steps{list-style:none;padding:0;margin:26px 0 0;position:relative}
+.steps::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:#c9ad80}
+.st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:10px 0}
+.st .dot{width:48px;height:48px;border-radius:50%;background:var(--dirt);color:var(--sand);display:grid;place-items:center;position:relative;z-index:1}
+.st.night .dot{background:#1d1426;color:var(--star)}
+.st.star .dot{background:var(--coral);color:#1a0f0a}
+.st .tm{font-weight:700;font-size:14px;color:#8a3a1c}
+.st h3{font-family:"Work Sans",sans-serif;font-weight:700;font-size:19px;margin:2px 0 4px}
+.st p{margin:0;max-width:70ch}
+.st .tip{margin-top:8px;background:#f8ecd6;border-radius:10px;padding:8px 12px;font-size:15px;display:flex;gap:8px;align-items:flex-start;max-width:70ch}
+.st .tip i,.st .tip svg{color:#a3361a;width:18px;height:18px;margin-top:2px}
+.cost{display:inline-block;margin-left:8px;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#2f7d4f;color:#fff;vertical-align:middle}.cost.paid{background:#8a3a1c}
+.bud{display:grid;gap:12px;margin-top:22px;max-width:820px}.br{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 64px;gap:12px;align-items:center}.br .tr{height:26px;background:#3a2c40;border-radius:8px;overflow:hidden}.br .tr i{display:block;height:100%;background:var(--star)}.br .tr i.f{background:#2f7d4f}.br b{text-align:right;font-size:18px;color:var(--star)}.br span{font-size:15px}.tot{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}.tot div{background:var(--night2);border-radius:14px;padding:14px 18px}.tot b{display:block;font-family:Rye,serif;font-size:36px;color:var(--star);line-height:1.1}.tot span{font-size:14px;color:var(--dim)}
+.st .map{font-size:14px;font-weight:600;margin-left:6px;white-space:nowrap}
+
+/* highlight vignettes */
+.vig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:28px}
+.vg{border-radius:16px;overflow:hidden;background:var(--dirt);color:var(--sand)}
+.vg svg{display:block;width:100%;height:auto}
+.vg div{padding:12px 14px}
+.vg b{display:block;font-size:16px}
+.vg span{font-size:14px;color:#d8c3a0}
+
+/* stargazing */
+.spots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.spot{background:var(--night2);border-radius:16px;padding:18px;display:grid;gap:8px;align-content:start}
+.spot .rk{font-family:Rye,serif;font-size:34px;color:var(--coral);line-height:1}
+.spot .drv{display:flex;gap:6px;align-items:center;color:var(--star);font-weight:600;font-size:14px}
+.spot .drv i,.spot .drv svg{width:16px;height:16px}
+.spot p{margin:0;color:var(--dim);font-size:15px}
+.meter{height:8px;border-radius:99px;background:#3a2c40;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--star);border-radius:99px}
+.meterl{font-size:13px;color:var(--dim)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-top:34px}
+.hacks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.hacks li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:start}
+.hacks .b{width:36px;height:36px;border-radius:10px;background:var(--night2);display:grid;place-items:center;color:var(--star)}
+.hacks b{display:block}
+.hacks span{color:var(--dim);font-size:15px}
+.tblw{overflow-x:auto;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--star);font-weight:600}
+
+/* heads up */
+.warn{background:#2a1418}
+.alerts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:20px}
+.al{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;background:#3a1c20;border-radius:14px;padding:14px}
+.al i,.al svg{color:var(--coral);width:26px;height:26px}
+.al b{display:block}
+.al span{font-size:15px;color:#e2c9bd}
+
+/* villa + pack */
+.villa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:800px){.villa{grid-template-columns:minmax(0,1fr)}}
+.amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:14px}
+.am{display:flex;gap:8px;align-items:center;background:var(--sand2);border-radius:10px;padding:10px;font-weight:600;font-size:15px}
+.am i,.am svg{color:#8a3a1c}
+.pack{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px}
+.pack label{display:flex;gap:10px;align-items:center;min-height:44px;padding:6px 10px;border-radius:10px;background:#f8ecd6;cursor:pointer}
+.pack input{width:20px;height:20px;accent-color:#a3361a}
+.pack input:checked+span{text-decoration:line-through;opacity:.55}
+.pack label:focus-within{outline:2px solid #a3361a}
+footer{font-size:14px;color:var(--dim)}
+footer a{color:var(--dim)}
+footer ul{padding-left:18px;columns:2 280px;margin:8px 0 0}
+@media(max-width:600px){.hrs span:nth-child(even){display:none}}
+@media(prefers-reduced-motion:no-preference){.met{animation:fall 6s linear infinite}@keyframes fall{0%{opacity:0;transform:translate(0,0)}6%{opacity:1}14%{opacity:0;transform:translate(-160px,110px)}100%{opacity:0;transform:translate(-160px,110px)}}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<svg id="heroArt" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07060c"/><stop offset=".62" stop-color="#1b1222"/><stop offset=".8" stop-color="#4a2532"/><stop offset=".92" stop-color="#b8554a"/></linearGradient>
+<linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1b2a"/><stop offset="1" stop-color="#1a1019"/></linearGradient>
+<linearGradient id="mf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6dc" stop-opacity="0"/><stop offset="1" stop-color="#fff6dc"/></linearGradient>
+<filter id="bl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="26"/></filter>
+<filter id="bl2"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="640" fill="url(#sk)"/>
+<g transform="rotate(-28 600 260)" opacity=".55">
+<ellipse cx="600" cy="250" rx="760" ry="70" fill="#d9c6e0" filter="url(#bl)" opacity=".35"/>
+<ellipse cx="560" cy="252" rx="520" ry="34" fill="#fff3dd" filter="url(#bl2)" opacity=".22"/>
+<ellipse cx="700" cy="262" rx="300" ry="12" fill="#1a1020" filter="url(#bl2)" opacity=".5"/>
+</g>
+<g id="stars"></g>
+<g id="mets"></g>
+<g transform="translate(170 395)">
+<circle r="15" fill="#3a2a35"/>
+<path d="M0 -15 A15 15 0 0 1 0 15 A9 15 0 0 0 0 -15Z" fill="#ffe9b8" transform="rotate(-35)"/>
+</g>
+<path d="M0 470 L90 430 L170 448 L260 400 L360 440 L470 410 L560 445 L660 395 L760 430 L860 405 L980 440 L1080 418 L1200 440 V640 H0Z" fill="#3b2433" opacity=".9"/>
+<path d="M0 500 L120 470 L240 492 L380 462 L520 495 L640 470 L800 500 L940 468 L1080 492 L1200 476 V640 H0Z" fill="url(#mt)"/>
+<g fill="#120b12">
+<path d="M690 640 C690 560 720 520 770 505 C800 470 860 470 880 500 C930 495 960 530 965 560 C1000 560 1030 600 1030 640Z"/>
+<path d="M900 640 C905 600 940 585 975 590 C1000 560 1060 560 1080 600 C1120 600 1150 620 1150 640Z"/>
+<ellipse cx="820" cy="520" rx="34" ry="26" fill="#1c1219"/>
+<path d="M0 640 V585 C40 560 110 570 140 600 C170 590 210 610 215 640Z"/>
+</g>
+<g id="trees" fill="#120b12" stroke="#120b12"></g>
+<rect y="560" width="1200" height="80" fill="#0e0910" opacity=".5"/>
+</svg>
+<div class="t">
+<div class="kicker">Sun 13 – Mon 14 Dec 2026 · 6 travellers · base camp in Twentynine Palms</div>
+<h1>Joshua Tree under<br>the Geminid meteors</h1>
+<p class="sub">You land on the peak night of the year's best meteor shower, with a moon that sets early. Here's the plan for both days, with the hours and tricks that make it work.</p>
+<div class="chips">
+<div class="chip"><i data-lucide="sparkles"></i><div><b>~50 / hour</b><span>Geminids at peak, dark sky (NASA)</span></div></div>
+<div class="chip"><i data-lucide="moon"></i><div><b>9 pm</b><span>Thin crescent moon sets</span></div></div>
+<div class="chip"><i data-lucide="clock"></i><div><b>~3 am</b><span>Strongest meteors</span></div></div>
+<div class="chip"><i data-lucide="wallet"></i><div><b>~$49 pp</b><span>Spend, including the one splurge</span></div></div>
+<div class="chip"><i data-lucide="thermometer-snowflake"></i><div><b>~30–35°F</b><span>Night low, colder in the park</span></div></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#sky">Sky this weekend</a><a href="#night">Night timeline</a><a href="#budget">Budget</a><a href="#day1">Day 1</a><a href="#stars">Stargazing playbook</a><a href="#day2">Day 2</a><a href="#alerts">Closures & warnings</a><a href="#villa">Villa & packing</a>
+</nav>
+
+<section class="band" id="sky">
+<div class="wrap">
+<h2>What's in the sky on your night</h2>
+<p class="lede">Most visitors only see "lots of stars." Here's what's actually up there on 13–14 December 2026, and where to look.</p>
+<div class="sky">
+<div class="ev big">
+<div>
+<div class="hd"><i data-lucide="sparkles"></i><h3>Geminid meteor shower: peak night</h3></div>
+<p style="margin-top:8px">The peak runs from Sunday night into Monday morning. Geminids are slow and bright, and sometimes yellow, green or blue. They're unusual because they come from an <b>asteroid</b> (3200 Phaethon) rather than a comet. They can appear anywhere in the sky but trace back to near Castor and Pollux in Gemini.</p>
+</div>
+<div>
+<div class="num">50–120</div>
+<p>meteors an hour: about 50 under clear, dark skies, according to NASA, and up to 120 in perfect conditions. Rates build after 10 pm and are strongest around 3 am.</p>
+</div>
+</div>
+<div class="ev"><div class="hd"><i data-lucide="moon"></i><h3>Crescent moon with earthshine</h3></div><div class="when">5:15–6:30 pm, low in the south-southwest</div><p>The moon is about 20% lit. Look for the "dark" part glowing faintly: that's sunlight reflected off Earth. Frame it with a Joshua tree. It sets around 9 pm.</p></div>
+<div class="ev"><div class="hd"><i data-lucide="orbit"></i><h3>Saturn</h3></div><div class="when">After sunset, south-southeast</div><p>A steady, creamy "star" that doesn't twinkle. You need a telescope to see the rings.</p></div>
+<div class="ev"><div class="hd"><i data-lucide="binoculars"></i><h3>Jupiter and Mars in Leo</h3></div><div class="when">Rise late evening, high in the south-southwest before dawn</div><p>Jupiter sits just 3° from the bright star Regulus. <b>In steadily held binoculars you can see up to 4 of Jupiter's moons</b> as tiny dots in a line. Mars is the reddish one nearby.</p></div>
+<div class="ev"><div class="hd"><i data-lucide="sunrise"></i><h3>Venus before dawn</h3></div><div class="when">Mon about 5:30–6:30 am, southeast</div><p>The brightest thing in the sky besides the moon, so bright it can cast a faint shadow from a truly dark spot. A reward for anyone still up after the meteor peak.</p></div>
+<div class="ev"><div class="hd"><i data-lucide="eye"></i><h3>Andromeda Galaxy</h3></div><div class="when">Evening, high in the northeast to overhead</div><p>A faint smudge you can see with your naked eye: an entire galaxy about 2.5 million light-years away. It's the farthest thing most people will ever see unaided. Easy in binoculars.</p></div>
+<div class="ev"><div class="hd"><i data-lucide="star"></i><h3>Orion Nebula and the Pleiades</h3></div><div class="when">Orion rises in the east around 7 pm</div><p>The fuzzy "star" in Orion's sword is a nursery where new stars are forming, and binoculars show its glow. The Pleiades, the Seven Sisters cluster, is spectacular in binoculars.</p></div>
+</div>
+<p class="note"><b>About the Milky Way:</b> the bright, dusty core in famous Milky Way photos is a summer sight, and it isn't above the horizon on December nights. What you'll get is the <b>winter Milky Way</b>, a softer band arching overhead through Cassiopeia and Perseus toward Orion. From the park it's clearly visible after 9 pm, and a 30-second phone photo shows far more than your eyes do.</p>
+</div>
+</section>
+
+<section class="band" id="night" style="background:#0f0b13">
+<div class="wrap">
+<h2>The night, hour by hour</h2>
+<p class="lede">Shading shows meteor activity. The darkest stretch, when the moon is down and the shower is building, starts at 9 pm.</p>
+<div class="tl">
+<div class="bar" role="img" aria-label="Sky timeline from 4 pm Sunday to 7 am Monday">
+<div class="rate"></div>
+<div id="marks"></div>
+</div>
+<div class="hrs"><span>4 pm</span><span>6 pm</span><span>8 pm</span><span>10 pm</span><span>Midnight</span><span>2 am</span><span>4 am</span><span>6 am</span></div>
+<ol class="tlist" id="tlist"></ol>
+<p class="note">Times are for Twentynine Palms. The sun, moon and planet times are approximate, calculated for that location; the moonset is NASA's figure for Sunday night.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="budget" style="background:#0f0b13">
+<div class="wrap">
+<h2>Budget: $24 in essentials, plus one $25 splurge</h2>
+<p class="lede">With the car and the house costing $100 each, you have $30 per person left. The essentials come in under that. The plan spends money only on the one experience you can't get in Europe: a desert roadhouse dinner with live music. Everything else is free. Figures assume 6 people sharing one car's costs.</p>
+<div class="bud" id="bud"></div>
+<div class="tot"><div><b>~$24</b><span>Essentials per person</span></div><div><b>~$49</b><span>With the Pappy &amp; Harriet's splurge</span></div><div><b>1 paid stop</b><span>Everything else is free</span></div></div>
+<p class="note"><b>Two cars?</b> A sedan seats 5, so 6 people need a second car. That adds about $15 per person for its pass and gas, adding about $15 each. To stay within budget, find a seat for the 6th person in someone else's car. Gas is estimated at about 330 miles, 30 mpg and roughly $5 a gallon.</p>
+<p class="note"><b>Student money tips:</b> one park pass covers everyone in the car. Sky's The Limit, Noah Purifoy, Mane Street, Whitewater and every trail here are free. Bring your own firewood and charcoal from home, since desert stores charge more.</p>
+</div>
+</section>
+
+<section class="band day" id="day1">
+<div class="wrap">
+<div class="dayhead">
+<div><h2>Day 1 · Sunday, December 13</h2><p class="lede">Cross the park from west to east with no backtracking, exit through the North Entrance at 3:30 pm, and reach the villa at check-in time.</p></div>
+<div class="meta"><span class="pill"><i data-lucide="car"></i>Leave 5:30 am (from LA)</span><span class="pill"><i data-lucide="sunset"></i>Sunset 4:37 pm</span></div>
+</div>
+<div class="vig" id="vig"></div>
+<ol class="steps" id="d1"></ol>
+</div>
+</section>
+
+<section class="band" id="stars">
+<div class="wrap">
+<h2>Stargazing playbook</h2>
+<p class="lede">Where to go after the moon sets at 9 pm, and how to see twice as much as everyone else out there.</p>
+<div class="spots" id="spots"></div>
+<div class="two">
+<div>
+<h3>Tricks that make the difference</h3>
+<ul class="hacks" id="hacks"></ul>
+</div>
+<div>
+<h3>Photo settings</h3>
+<div class="tblw"><table>
+<thead><tr><th>Shot</th><th>Phone</th><th>Camera</th></tr></thead>
+<tbody>
+<tr><td>Milky Way + Joshua tree</td><td>Night mode, max 30 s, on a tripod or rock, 3-second timer</td><td>14–24 mm, f/2.8, ISO 3200, 15–20 s</td></tr>
+<tr><td>Meteors</td><td>Live Photo / long exposure, many shots in a row</td><td>Intervalometer, aim ~45° away from Gemini</td></tr>
+<tr><td>Moon + earthshine</td><td>Tap the moon, lower the exposure</td><td>200 mm+, ISO 400, 1/4–1 s</td></tr>
+<tr><td>Light-painted tree</td><td>Sweep a dim warm light across the tree for 1 s during a 30 s shot</td><td>Same, at ISO 1600</td></tr>
+</tbody></table></div>
+<p class="note">Focus: switch to manual and focus on a bright star (Jupiter or Sirius), zoomed in to max on the screen. Wipe the lens — desert dust ruins star points.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band day" id="day2">
+<div class="wrap">
+<div class="dayhead">
+<div><h2>Day 2 · Monday, December 14</h2><p class="lede">An art museum in the desert, an old Western town, then a river canyon in the wind farm country. Almost every stop is free, and the car is home with time to spare.</p></div>
+<div class="meta"><span class="pill"><i data-lucide="key-round"></i>Checkout by 11 am</span><span class="pill"><i data-lucide="house"></i>Car back 8 pm</span></div>
+</div>
+<ol class="steps" id="d2"></ol>
+</div>
+</section>
+
+<section class="band warn" id="alerts">
+<div class="wrap">
+<h2>Before you go: closures and warnings</h2>
+<p class="lede">These come from the park's alerts page (checked 11 Dec 2026) and your booking. Most visitors only find out at the trailhead.</p>
+<div class="alerts" id="al"></div>
+</div>
+</section>
+
+<section class="band day" id="villa">
+<div class="wrap villa">
+<div>
+<h2>Your base camp</h2>
+<p>A mid-century house in Twentynine Palms, across the road from the Oasis of Mara and <b>less than 5 minutes from the park's North Entrance</b>. 3 bedrooms (2 kings, 1 queen), 2 baths, rated 4.87 by 287 guests. <a href="https://www.airbnb.com/rooms/853747329129947731">Open the listing</a></p>
+<div class="amen" id="amen"></div>
+<p class="lede" style="margin-top:14px">Check-in after 4 pm with a lockbox. Checkout before 11 am. There's no washer or dryer, despite the listing.</p>
+</div>
+<div>
+<h2>Pack list</h2>
+<p class="lede">Tick items off as you pack. Your ticks are saved only in this browser.</p>
+<ul class="pack" id="pack"></ul>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<b>Sources</b>
+<ul>
+<li><a href="https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/">NASA: 2026 Geminids guide</a></li>
+<li><a href="https://whenthecurveslineup.com/2026/12/04/2026-december-13-brilliant-venus-before-sunrise-jupiter-mars-and-the-evening-moon/">Planets on Dec 13, 2026 (J. Hunt)</a></li>
+<li><a href="https://www.nps.gov/jotr/planyourvisit/conditions.htm">Joshua Tree NP: alerts & conditions</a></li>
+<li><a href="https://www.nps.gov/jotr/learn/news/20261130trailclosures.htm">NPS: trail closures, Nov 30, 2026</a></li>
+<li><a href="https://pappyandharriets.com/info/">Pappy & Harriet's: hours</a></li>
+<li><a href="https://wildlandsconservancy.org/preserves/whitewater/weekendreservations">Whitewater Preserve (Wildlands Conservancy)</a></li>
+<li><a href="https://www.noahpurifoy.com/visit">Noah Purifoy Outdoor Museum</a></li>
+<li><a href="https://www.skysthelimit29.org/calendar.html">Sky's The Limit Observatory</a></li>
+<li><a href="https://joshuatree.guide/integratron">Integratron (third-party guide)</a></li>
+</ul>
+<p style="margin-top:12px">Prices and hours change. Check Whitewater Preserve and the park alerts the night before you leave.</p>
+</div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+
+/* hero stars, meteors, Joshua trees */
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+let s='';for(let i=0;i<260;i++){const x=rnd()*1200,y=rnd()*440,r=rnd()<.06?1.8:rnd()*1.1+.3;s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="#fff6e0" opacity="${(.35+rnd()*.65).toFixed(2)}"/>`}
+$('stars').innerHTML=s;
+const mets=[[980,80,150],[760,40,110],[1110,190,90],[520,120,130],[880,260,80]];
+$('mets').innerHTML=mets.map((m,i)=>`<g class="met" style="animation-delay:${i*1.3}s"><line x1="${m[0]}" y1="${m[1]}" x2="${m[0]+m[2]}" y2="${m[1]-m[2]*.68}" stroke="url(#mf)" stroke-width="2.4" stroke-linecap="round" transform="rotate(180 ${m[0]} ${m[1]})"/></g>`).join('');
+const tuft=(x,y,r)=>{let p='';for(let a=0;a<14;a++){const t=a/14*Math.PI*2,l=a%2?r*.45:r;p+=`${(x+Math.cos(t)*l).toFixed(1)},${(y+Math.sin(t)*l).toFixed(1)} `}return `<polygon points="${p}" stroke="none"/>`};
+const tree=(x,y,k)=>{const h=150*k,w=9*k;const b=[[0,-h,0,-h*.62],[-46*k,-h*.92,0,-h*.55],[52*k,-h*.98,0,-h*.6],[-80*k,-h*.7,-30*k,-h*.75],[30*k,-h*1.18,20*k,-h*.85]];
+let g=`<path d="M${x} ${y} L${x} ${y-h*.62}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+b.forEach(([ex,ey,sx,sy])=>{g+=`<path d="M${x+sx} ${y+sy} Q${x+(sx+ex)/2} ${y+sy-10*k} ${x+ex} ${y+ey}" stroke-width="${w*.7}" stroke-linecap="round" fill="none"/>`+tuft(x+ex,y+ey,18*k)});return g};
+$('trees').innerHTML=tree(330,575,1.25)+tree(1080,560,.8)+tree(560,560,.55)+tree(70,590,.65);
+
+/* night timeline: 0 = 4 pm, 15 h span */
+const ev=[[.62,'4:37 pm','Sunset. Golden light, then the crescent moon appears'],[2.1,'6:05 pm','Fully dark. Saturn, Andromeda, first meteors'],[5,'9:00 pm','Moonset. The darkest sky begins, so drive into the park'],[6.5,'~10:30 pm','Jupiter and Mars rise in the east; meteor rates climb'],[11,'~3:00 am','Geminids at their strongest'],[13.3,'~5:20 am','Venus rises, brilliant in the southeast'],[14.7,'6:43 am','Sunrise']];
+$('marks').innerHTML=ev.map((e,i)=>`<span class="mk" style="left:${(e[0]/15*100).toFixed(1)}%" data-n="${i+1}"></span>`).join('');
+$('tlist').innerHTML=ev.map((e,i)=>`<li><span class="n">${i+1}</span><span class="tm">${e[1]}</span><span>${e[2]}</span></li>`).join('');
+
+/* vignettes */
+const V={
+arch:`<svg viewBox="0 0 240 130"><rect width="240" height="130" fill="#f2a46b"/><circle cx="190" cy="34" r="16" fill="#ffe1a8"/><path d="M0 100 L240 92 V130 H0Z" fill="#c9884f"/><path d="M40 112 C40 60 80 40 120 42 C170 44 200 70 200 112 L172 112 C170 86 150 72 122 72 C94 72 72 88 70 112Z" fill="#8a4a2a"/><path d="M40 112 C40 60 80 40 120 42 C140 43 155 48 168 57 C140 50 90 52 66 84 C58 96 56 104 56 112Z" fill="#b4673a"/></svg>`,
+ryan:`<svg viewBox="0 0 240 130"><rect width="240" height="130" fill="#9fc3d6"/><path d="M0 130 L70 50 L110 80 L150 30 L240 120 V130Z" fill="#7a5a4a"/><path d="M150 30 L240 120 L200 120 L150 45 Z" fill="#5e4236"/><path d="M0 130 L240 115 V130Z" fill="#4a3428"/><rect x="146" y="18" width="3" height="14" fill="#2b1a12"/><path d="M149 18 L162 22 L149 26Z" fill="#d2452a"/><g fill="#2b1a12"><circle cx="40" cy="104" r="3"/><rect x="38.5" y="104" width="3" height="16"/></g></svg>`,
+town:`<svg viewBox="0 0 240 130"><rect width="240" height="130" fill="#f6c27a"/><path d="M0 104 H240 V130 H0Z" fill="#b7814b"/><g><rect x="14" y="44" width="70" height="60" fill="#7b4126"/><rect x="14" y="36" width="70" height="12" fill="#5a2c18"/><rect x="26" y="70" width="18" height="34" fill="#2b1a12"/><rect x="54" y="62" width="20" height="16" fill="#ffd98a"/><rect x="96" y="30" width="78" height="74" fill="#9a5a34"/><rect x="104" y="40" width="62" height="14" fill="#efdfc2"/><rect x="110" y="44" width="50" height="6" fill="#7b4126"/><rect x="104" y="66" width="22" height="38" fill="#2b1a12"/><rect x="138" y="66" width="22" height="18" fill="#ffd98a"/><rect x="186" y="52" width="46" height="52" fill="#6e3a22"/><rect x="194" y="70" width="14" height="34" fill="#2b1a12"/></g><path d="M0 104 H240" stroke="#5a2c18" stroke-width="3"/></svg>`,
+tram:`<svg viewBox="0 0 240 130"><rect width="240" height="130" fill="#ffb27a"/><path d="M0 70 L50 30 L90 55 L140 15 L190 45 L240 25 V130 H0Z" fill="#a9573a"/><path d="M120 26 L140 15 L160 27 L148 25 L140 30Z" fill="#fff6e8"/><path d="M0 90 L60 60 L120 80 L180 58 L240 80 V130 H0Z" fill="#7a3b28"/><path d="M60 130 C90 110 110 100 120 92 C135 100 150 112 190 130Z" fill="#5fa8c2"/><path d="M100 118 C112 108 120 102 124 98" stroke="#d8f0f7" stroke-width="2" fill="none"/><g stroke="#2b1a12" stroke-width="2"><path d="M30 60 V35 M210 64 V38"/></g><g fill="none" stroke="#2b1a12" stroke-width="1.6"><path d="M22 35 H38 M30 27 V43"/><path d="M202 38 H218 M210 30 V46"/></g></svg>`};
+const vg=[['arch','Arch Rock & Heart Rock','Day 1, 2:15 pm · golden light'],['ryan','Ryan Mountain','Day 1, 10:30 am · the best 360° view'],['town','Pioneertown','Day 2, 12:30 pm · 1940s film-set town'],['tram','Whitewater Preserve','Day 2, 3:00 pm · free river canyon']];
+$('vig').innerHTML=vg.map(v=>`<div class="vg">${V[v[0]]}<div><b>${v[1]}</b><span>${v[2]}</span></div></div>`).join('');
+
+/* itineraries */
+const step=x=>`<li class="st ${x.k||''}"><span class="dot"><i data-lucide="${x.i}"></i></span><div><div class="tm">${x.t}</div><h3>${esc(x.h)}${x.c?`<span class="cost${x.c==='Free'||x.c==='Included'?'':' paid'}">${x.c}</span>`:''}${x.m?`<a class="map" href="${gm(x.m)}">Map</a>`:''}</h3><p>${x.d}</p>${x.tip?`<div class="tip"><i data-lucide="lightbulb"></i><span>${x.tip}</span></div>`:''}</div></li>`;
+const d1=[
+{t:'5:30 am',i:'car',h:'Leave home',c:'$35 per car pass',d:'From LA it takes about 2½ hours to reach the West Entrance. Freeways are quiet on Sunday mornings.',tip:'Buy the park pass online on Recreation.gov the night before (about $35 per car, valid for 7 days) so you don\'t have to pay at the booth.'},
+{t:'8:00 am',i:'fuel',h:'Gas stop in Yucca Valley',c:'Gas',m:'gas station Yucca Valley CA',d:'Eat a breakfast you packed at home on the drive. Fill the tank here so you never have to think about fuel again.',tip:'<b>Shop before you leave home:</b> Costco, Trader Joe\'s or a big supermarket is much cheaper than desert-town shops. Bring all water (a gallon each), lunch, dinner, breakfast and s\'mores. Nothing is for sale inside the park.'},
+{t:'8:45 am',i:'mountain',h:'West Entrance, then Hidden Valley',c:'Free',m:'Hidden Valley Trailhead Joshua Tree',d:'A 1-mile loop through a valley walled in by boulders, said to have been used by cattle rustlers. Watch the rock climbers on the cliffs.',tip:'Get there before 9:30, because the West Entrance line builds quickly on Sunday mornings.'},
+{t:'9:45 am',i:'binoculars',h:'Keys View',c:'Free',m:'Keys View Joshua Tree',d:'A view across the Coachella Valley to the San Andreas Fault, the Salton Sea and snowy Mt San Jacinto.',tip:'Go in the morning: the park says this road can close around sunset because of traffic. The morning air is also clearer.'},
+{t:'10:30 am',i:'footprints',h:'Hike Ryan Mountain',c:'Free',m:'Ryan Mountain Trailhead',d:'3 miles round trip with about 1,000 ft of climbing, and the best 360° view in the park. December\'s cool weather makes this the ideal time for it.',tip:'Want something easier? Walk to Barker Dam and the petroglyphs instead. The loop trail is partly closed, but the dam and petroglyphs are open.'},
+{t:'12:30 pm',i:'utensils',h:'Picnic, then Hall of Horrors',c:'Free',m:'Hall of Horrors Joshua Tree',d:'Eat lunch in the Ryan Mountain parking lot, then explore Hall of Horrors, a set of narrow rock corridors that most visitors drive straight past.'},
+{t:'1:30 pm',i:'camera',h:'Skull Rock and Jumbo Rocks',c:'Free',m:'Skull Rock Joshua Tree',d:'Photograph Skull Rock right by the road, then scramble over the huge boulders behind it.',tip:'The trail work near Skull Rock only closes sections on weekdays, so Sunday is fine.'},
+{t:'2:15 pm',i:'heart',h:'Arch Rock and the hidden Heart Rock',c:'Free',m:'Arch Rock Trail Joshua Tree',d:'A short trail from White Tank campground. Heart Rock has no sign; it\'s a few minutes\' walk past Arch Rock.',tip:'Low afternoon sun turns the granite gold, making this the best photo stop of the day.'},
+{t:'3:30 pm',i:'route',h:'Leave through the North Entrance',d:'You\'ve crossed the whole park without backtracking, and the villa is 5 minutes from this gate.'},
+{t:'4:00 pm',i:'key-round',h:'Check in at the villa',d:'The lockbox code arrives by message beforehand. Unload, then grab blankets and jackets.'},
+{t:'4:37 pm',i:'sunset',k:'star',h:'Sunset at Sky\'s The Limit Observatory',c:'Free',m:'Sky\'s The Limit Observatory Twentynine Palms',d:'Open grounds right at the park boundary, 2 minutes from the villa.',tip:'Around 5:15, look low in the south-southwest for the crescent moon showing earthshine.'},
+{t:'5:15 pm',i:'music',k:'star',h:'The splurge: dinner at Pappy & Harriet\'s',c:'~$25 pp',m:'Pappy and Harriets Pioneertown',d:'A 1940s Old West roadhouse in Pioneertown, a 45-minute drive away. You get mesquite-grilled BBQ by a wood fire, cowboys-and-bikers decor, and live country and rock on stage. Nothing like it exists in Europe. Open daily 11 am–11 pm.',tip:'Shared platters keep it to about $20–30 each (an estimate, so check the menu). Call ahead for 6 on 760-228-2222 (the number from a listing) and look up Sunday\'s band on their calendar. Leave by 7:45 to be back before the 9 pm moonset.'},
+{t:'8:30 pm',i:'flame',k:'night',h:'Fire pit and hot tub',c:'Included',d:'Make s\'mores by the fire and soak in the hot tub while the moon sets. Saturn is up in the south-southeast.'},
+{t:'9:15 pm',i:'moon-star',k:'star',h:'Once the moon sets, drive into the park',c:'Free',d:'Drive 25 minutes to the Jumbo Rocks and Arch Rock area, the darkest sky of the trip. Stay until around midnight.',tip:'See the stargazing playbook below for where to park and how to watch.'},
+{t:'12:30 am',i:'bath',k:'night',h:'Watch meteors from the hot tub',c:'Included',d:'Back at the villa, lie back in the hot tub or on the loungers. Meteor rates keep rising until about 3 am, so anyone with stamina can watch the peak from the backyard.'}];
+const d2=[
+{t:'5:20 am',i:'sunrise',k:'night',h:'Optional: watch Venus rise',c:'Free',d:'Brilliant Venus appears in the southeast, with Jupiter and Mars high in the southwest. You only need to step into the backyard.'},
+{t:'8:00 am',i:'coffee',h:'Slow breakfast in the sunroom',c:'Free',m:'Oasis of Mara Twentynine Palms',d:'Cook in the full kitchen, then walk across the road to the Oasis of Mara, the original 29 palms. The trail is open as far as the oasis.',tip:'Still have energy? Hike <b>49 Palms Oasis</b> instead (3 miles round trip, a 10-minute drive away). It\'s a palm oasis hidden in a rocky canyon that most visitors never find.'},
+{t:'10:45 am',i:'key-round',h:'Check out (before 11 am)',d:'On the way out, drive along the main road past the Twentynine Palms murals.'},
+{t:'11:30 am',i:'palette',h:'Noah Purifoy Outdoor Museum',c:'Free',m:'Noah Purifoy Outdoor Museum Joshua Tree',d:'Ten acres of large sculptures built from discarded objects by a Los Angeles artist. Free, and open sunrise to sunset.',tip:'Follow it with a 10-minute stop at <b>Desert Christ Park</b> in Yucca Valley, a hillside of strange 1950s concrete statues. It\'s free.'},
+{t:'12:30 pm',i:'music',k:'star',h:'Pioneertown Mane Street',c:'Free',m:'Pioneertown Mane Street',d:'Walk Mane Street, a real 1940s Western movie set where the storefronts are still standing. Eat a picnic lunch from your cooler.',tip:'Step inside Pappy &amp; Harriet\'s, the famous roadhouse (open daily 11 am–11 pm), to see the walls covered in band memorabilia. Splitting a drink at the bar is the low-cost way to get the vibe.'},
+{t:'2:15 pm',i:'car',h:'Drive to Whitewater Preserve',d:'About 45 minutes down Highway 62, just off I-10 before Palm Springs.'},
+{t:'3:00 pm',i:'waves',k:'star',h:'Whitewater Preserve',c:'Free',m:'Whitewater Preserve',d:'A Wild and Scenic river running through a red-rock canyon below the snowy San Gorgonio peaks, with trout ponds, shade trees and short trails. Bighorn sheep are sometimes spotted on the slopes. Free, open 8 am–5 pm.',tip:'It can close after flash-flood warnings, and the park reported heavy rain this month. Call 760-325-7222 that morning. If it\'s closed, stop at the Cabazon dinosaurs on I-10, which you can see from the parking lot for free.'},
+{t:'4:15 pm',i:'sunset',h:'Head home',d:'Watch the sunset over the San Gorgonio Pass wind farms as you join I-10. With Monday traffic, expect to reach LA around 6:30–7:15, with a buffer before the 8 pm return.'},
+{t:'8:00 pm',i:'house',h:'Return the car',d:'Leave yourselves 15 minutes to do the return check with the rental company.'}];
+$('d1').innerHTML=d1.map(step).join('');
+$('d2').innerHTML=d2.map(step).join('');
+
+/* stargazing spots */
+const sp=[
+['1','Jumbo Rocks, Skull Rock and Arch Rock area','25 min',85,'The best overall choice. Huge boulders and Joshua trees stand out against the sky for photos, and the paved lots make it safe to pull fully off the road.','Jumbo Rocks Joshua Tree'],
+['2','Pinto Basin Road pullouts','40 min',100,'The darkest sky, far from the glow of Palm Springs. It\'s low desert with ocotillo instead of Joshua trees. The Cholla garden lot is closed, so use the pullouts past it.','Pinto Basin Road Joshua Tree'],
+['3','Villa backyard and hot tub','0 min',55,'Good for the late hours around the peak, warm and with no drive. Town lights wash out the fainter stars, but the bright meteors still stand out.',''],
+['4','Sky\'s The Limit Observatory grounds','2 min',65,'Open grounds right at the park boundary. Check its calendar for any public event on the Geminid peak.','Sky\'s The Limit Observatory Twentynine Palms']];
+$('spots').innerHTML=sp.map(x=>`<div class="spot"><span class="rk">${x[0]}</span><h3 style="font-family:'Work Sans';font-weight:700;font-size:18px">${esc(x[1])}</h3><span class="drv"><i data-lucide="car"></i>${x[2]} from the villa${x[5]?` · <a href="${gm(x[5])}">Map</a>`:''}</span><div class="meter" aria-hidden="true"><i style="width:${x[3]}%"></i></div><span class="meterl">Sky darkness ${x[3]}/100 (rough estimate)</span><p>${x[4]}</p></div>`).join('');
+const hk=[
+['eye','Let your eyes adjust for 20–30 minutes','Most people give up after 5 minutes. Fully dark-adapted eyes can see several times more stars.'],
+['smartphone','Turn your phone red','Go to Settings → Accessibility → Display & Text Size → Color Filters → Color Tint, and set it to red at full intensity. Then make Accessibility Shortcut (triple-click the side button) switch it on and off. A single bright screen resets everyone\'s night vision.'],
+['bed','Lie flat and look halfway up','Lie on blankets or sleeping bags with your feet pointing south. Don\'t stare at Gemini itself: meteors seen away from that point leave longer trails.'],
+['flashlight','Use red light only and switch headlights off','Park facing away from the group. Some red headlamps cost very little, and the people around you will appreciate it.'],
+['wifi-off','Save maps for offline use','Download offline Google Maps and the NPS app, plus Stellarium or Sky Guide. There\'s no cell signal in most of the park.'],
+['thermometer-snowflake','Dress for 30°F','The park is higher and colder than town. Bring beanies, gloves, hand warmers and a thermos of hot chocolate, and take the villa\'s throws.'],
+['cloud','Check the cloud forecast the night before','Clear Outside and Astrospheric forecast cloud cover hour by hour. If Sunday looks cloudy, the night of the 12th–13th or 14th–15th still has good meteor rates.']];
+$('hacks').innerHTML=hk.map(h=>`<li><span class="b"><i data-lucide="${h[0]}"></i></span><div><b>${h[1]}</b><span>${h[2]}</span></div></li>`).join('');
+
+/* alerts */
+const al=[
+['ban','Cholla Cactus Garden is closed','The trail and parking lot are closed until late April. You can only see the cactus from the road.'],
+['footprints','The Barker Dam loop is cut short','You can reach the dam and the petroglyphs, but the loop beyond the dam is closed.'],
+['triangle-alert','Keys View road at sunset','It can close because of traffic, which is why Keys View is scheduled for the morning.'],
+['construction','Dirt roads washed out','Geology Tour, Queen Valley, Bighorn Pass, O\'Dell and Berdoo Canyon roads are closed. Keep the sedan on paved roads.'],
+['users','6 people won\'t fit in one sedan','A Kia sedan seats 5. You\'ll need a second car or a 7-seat vehicle.'],
+['fuel','No gas in the park','Fill up in Yucca Valley, Joshua Tree or Twentynine Palms before you enter.'],
+['signal-zero','No cell signal','Coverage is patchy or missing inside the park, so agree on a meeting point and a time.'],
+['droplets','Oasis of Mara trail','It\'s open only as far as the oasis because of flood damage.']];
+$('al').innerHTML=al.map(a=>`<div class="al"><i data-lucide="${a[0]}"></i><div><b>${a[1]}</b><span>${a[2]}</span></div></div>`).join('');
+
+/* budget */
+const bd=[['Park pass','$35 per car ÷ 6',6,''],['Gas','~11 gal ÷ 6',9,''],['Groceries','2 breakfasts, 2 lunches, s\'mores',9,''],['Pappy & Harriet\'s','The one splurge (estimate)',25,''],['Everything else','All other stops are free',0,'f']];
+$('bud').innerHTML=bd.map(b=>`<div class="br"><span><b style="font-size:15px;color:inherit;text-align:left;display:block">${b[0]}</b>${esc(b[1])}</span><div class="tr"><i class="${b[3]}" style="width:${Math.max(b[2]/30*100,1.5)}%"></i></div><b>$${b[2]}</b></div>`).join('');
+
+/* villa amenities */
+const am=[['bath','Hot tub (winter)'],['flame','Fire pit'],['sun','Sun loungers'],['beef','Charcoal grill'],['chef-hat','Full kitchen'],['tv','55" smart TV'],['wine','Vintage bar'],['mountain','Mountain views'],['wifi','Wifi'],['dices','Board games & cornhole']];
+$('amen').innerHTML=am.map(a=>`<div class="am"><i data-lucide="${a[0]}"></i>${a[1]}</div>`).join('');
+
+/* pack list */
+const pk=['Red headlamp (one each)','Blankets or sleeping bags','Camp chairs that recline','Beanie, gloves and a down jacket','Hand warmers','Binoculars','Phone tripod or mini tripod','Thermos for hot chocolate','1 gallon of water per person','Groceries for 2 breakfasts and 2 lunches','Cooler with ice','Student IDs','Charcoal, lighter and s\'mores','Sunscreen and sunglasses','Hiking shoes','Power bank','Park pass, already bought','Swimsuits for the hot tub'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('jt-pack')||'{}')}catch(e){}
+$('pack').innerHTML=pk.map((p,i)=>`<li><label><input type="checkbox" id="pk${i}" ${saved[i]?'checked':''}><span>${esc(p)}</span></label></li>`).join('');
+$('pack').addEventListener('change',e=>{const i=e.target.id.slice(2);saved[i]=e.target.checked;try{localStorage.setItem('jt-pack',JSON.stringify(saved))}catch(x){}});
+
+if(window.lucide)lucide.createIcons({attrs:{'stroke-width':2}});
+}
+</script>
+</body>
+</html>
